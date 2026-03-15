@@ -1,0 +1,26 @@
+# Gradle
+.gradle/
+build/
+app/build/
+
+# Android Studio
+.idea/
+*.iml
+*.iws
+.DS_Store
+
+# Local configuration
+local.properties
+
+# Build logs and temporary files
+build_*.txt
+build3.txt
+build4.txt
+kotlin_errors.txt
+resource_error.txt
+build_output*.txt
+build_v*.txt
+build_final*.txt
+
+# Kotlin
+.kotlin/

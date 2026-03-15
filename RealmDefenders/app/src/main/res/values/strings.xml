@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Realm Defenders</string>
+    <string name="menu_play">Play</string>
+    <string name="menu_options">Options</string>
+    <string name="menu_credits">Credits</string>
+    <string name="wave">Wave</string>
+    <string name="gold">Gold</string>
+    <string name="lives">Lives</string>
+    <string name="score">Score</string>
+    <string name="victory">Victory!</string>
+    <string name="defeat">Defeated!</string>
+    <string name="next_wave">Next Wave</string>
+    <string name="place_tower">Place Tower</string>
+    <string name="upgrade">Upgrade</string>
+    <string name="sell">Sell</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+    <string name="restart">Restart</string>
+    <string name="main_menu">Main Menu</string>
+</resources>
